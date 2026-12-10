@@ -109,7 +109,7 @@ export const seoPages: Record<string, SEOPageData> = {
       {
         heading: 'Interior detailing that goes beyond a vacuum',
         paragraphs: [
-          "Our interior detailing in Hollywood covers everything a quick vacuum misses: deep extraction of carpets and seats, steam cleaning of cracks and crevices, conditioning of leather or fabric upholstery, full dashboard and trim restoration, interior glass cleaning, and odor elimination.",
+          "Our interior detailing packages in Hollywood cover everything a quick vacuum misses, depending on the tier: deep extraction of carpets and seats, steam cleaning of cracks and crevices, conditioning of leather or fabric upholstery, full dashboard and trim restoration, interior glass cleaning, and odor elimination.",
           "If your car sees kids, pets, beach trips, or just daily life in South Florida, interior detailing resets it — lifting out sand, salt, stains, and smells that build up over months of regular use.",
         ],
       },
@@ -124,9 +124,9 @@ export const seoPages: Record<string, SEOPageData> = {
       {
         heading: 'Showroom packages and pricing',
         paragraphs: [
-          'Signature Details at Frothy start at $65 and go up to $299 for our showroom-level packages, with separate sedan, SUV, and XL SUV pricing. Every detailing package can be paired with ceramic coating for long-term protection once the correction work is done — see full pricing on our services page.',
+          'Detail packages at Frothy start at $65 for a Signature Detail and go up to $299 for our Showroom Detail, with separate sedan, SUV, and XL SUV pricing. Every detailing package can be paired with ceramic coating for long-term protection once the correction work is done — see full pricing on our services page.',
           "Detailing is by appointment so we can give your vehicle the time it needs — book online or call us directly and we'll walk you through which package fits your car best.",
-          "Many of our Hollywood, FL detailing customers start with a Signature Detail or Executive Finish and move up to a Signature Detail or Showroom package once they see the difference paint correction and proper interior treatment makes. If you're not sure which tier your car needs, send us a few photos when you call and we'll recommend a starting point.",
+          "Many of our Hollywood, FL detailing customers start with a Signature Detail or Executive Finish and move up to a Full Detail or Showroom Detail once they see the difference paint correction and proper interior treatment makes. If you're not sure which tier your car needs, send us a few photos when you call and we'll recommend a starting point.",
           "Detailing pairs especially well with our monthly memberships — Gold and Platinum members get a Signature Detail or Executive Finish included every month, so the deeper clean becomes part of your regular routine instead of an occasional splurge.",
         ],
       },

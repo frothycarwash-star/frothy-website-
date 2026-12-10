@@ -32,7 +32,7 @@ export default function CarWashSunnyIsles() {
     },
     {
       q: `Which membership is best for Sunny Isles protection?`,
-      a: `Platinum membership ($119.99/month) provides ideal protection with unlimited washes and premium treatments. Gold works for budget-conscious drivers.`
+      a: `Platinum membership ($229/month) provides ideal protection with four Inside & Out washes and a monthly Executive Finish. Gold ($179/month) works for budget-conscious drivers.`
     }
   ]
 
@@ -96,7 +96,7 @@ Sunny Isles beachside location creates exceptional challenges for vehicle mainte
 
         <section className="mb-12">
           <h2 className="text-3xl font-bold text-gray-900 mb-6">Platinum Protection for Sunny Isles Vehicles</h2>
-          <p className="text-gray-700 leading-relaxed whitespace-pre-wrap">For Sunny Isles drivers serious about vehicle protection, our Platinum membership ($119.99/month) is an ideal investment. It includes unlimited hand washes, monthly ceramic-enhanced detail service, priority scheduling, and access to our premium protective treatments. Platinum members receive personalized recommendations for their specific vehicles and enjoy maximum convenience. Many Sunny Isles luxury vehicle owners choose Platinum as essential vehicle maintenance that preserves their investment.</p>
+          <p className="text-gray-700 leading-relaxed whitespace-pre-wrap">For Sunny Isles drivers serious about vehicle protection, our Platinum membership ($229/month) is an ideal investment. It includes four Inside & Out washes, a monthly Executive Finish with shampoo, leather care, premium wax, and trim restoration, plus VIP priority scheduling. Platinum members receive personalized recommendations for their specific vehicles and enjoy maximum convenience. Many Sunny Isles luxury vehicle owners choose Platinum as essential vehicle maintenance that preserves their investment.</p>
         </section>
 
         <section className="mb-12">

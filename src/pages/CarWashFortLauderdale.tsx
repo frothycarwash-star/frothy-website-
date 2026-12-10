@@ -24,7 +24,7 @@ export default function CarWashFortLauderdale() {
     },
     {
       q: `What membership is best for Fort Lauderdale drivers?`,
-      a: `Our Gold membership ($79.99/month) is ideal for most Fort Lauderdale drivers, providing unlimited washes plus monthly wax for comprehensive salt and UV protection.`
+      a: `Our Gold membership ($179/month) is ideal for most Fort Lauderdale drivers, with four Inside & Out washes, wax on every visit, and a monthly Signature Detail for salt and UV protection.`
     },
     {
       q: `Do you service vehicles from surrounding areas like Davie and Dania Beach?`,
@@ -96,7 +96,7 @@ Fort Lauderdale tropical climate, salt air exposure, and intense sun create uniq
 
         <section className="mb-12">
           <h2 className="text-3xl font-bold text-gray-900 mb-6">Membership Options in Fort Lauderdale</h2>
-          <p className="text-gray-700 leading-relaxed whitespace-pre-wrap">Our Silver membership ($39.99/month) includes two full washes and two exterior touch-ups monthly—perfect for maintaining your Fort Lauderdale vehicle. Gold membership ($79.99/month) offers unlimited full washes plus monthly wax treatment and monthly detail. Platinum membership ($119.99/month) includes all Gold benefits plus premium finishing and priority scheduling. Each membership tier is designed to keep your Fort Lauderdale vehicle protected from salt air and UV while maintaining showroom appearance.</p>
+          <p className="text-gray-700 leading-relaxed whitespace-pre-wrap">Our Silver membership ($119/month) includes two Inside & Out washes and two exterior washes every month—perfect for maintaining your Fort Lauderdale vehicle. Gold membership ($179/month) includes four Inside & Out washes with wax on every visit, a monthly Signature Detail, and priority scheduling. Platinum membership ($229/month) includes four Inside & Out washes, a monthly Executive Finish, and VIP priority. Each membership tier is designed to keep your Fort Lauderdale vehicle protected from salt air and UV while maintaining showroom appearance.</p>
         </section>
 
         <section className="mb-12">

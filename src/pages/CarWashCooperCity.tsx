@@ -24,7 +24,7 @@ export default function CarWashCooperCity() {
     },
     {
       q: `Is Gold membership sufficient protection for my Cooper City car?`,
-      a: `For most Cooper City drivers, Gold membership ($79.99/month) provides excellent protection with unlimited washes and monthly wax treatment.`
+      a: `For most Cooper City drivers, Gold membership ($179/month) provides excellent protection with four Inside & Out washes, wax on every visit, and a monthly Signature Detail.`
     },
     {
       q: `Do you offer quick wash options for busy Cooper City drivers?`,
@@ -96,7 +96,7 @@ Cooper City tropical location brings intense UV exposure, salt air, and high hum
 
         <section className="mb-12">
           <h2 className="text-3xl font-bold text-gray-900 mb-6">Membership Plans for Cooper City Residents</h2>
-          <p className="text-gray-700 leading-relaxed whitespace-pre-wrap">Our Silver membership ($39.99/month) offers two full washes and two touch-ups monthly. Gold membership ($79.99/month) provides unlimited washes, monthly wax, and monthly detail service—ideal for most Cooper City drivers. Platinum membership ($119.99/month) adds premium finishes, ceramic-enhanced protection, and priority scheduling. Cooper City residents choosing memberships save significantly compared to single washes while ensuring consistent professional maintenance that maximizes vehicle value.</p>
+          <p className="text-gray-700 leading-relaxed whitespace-pre-wrap">Our Silver membership ($119/month) offers two Inside & Out washes and two exterior washes monthly. Gold membership ($179/month) provides four Inside & Out washes with wax on every visit, a monthly Signature Detail, and priority scheduling—ideal for most Cooper City drivers. Platinum membership ($229/month) adds a monthly Executive Finish and VIP priority. Cooper City residents choosing memberships save significantly compared to single washes while ensuring consistent professional maintenance that maximizes vehicle value.</p>
         </section>
 
         <section className="mb-12">

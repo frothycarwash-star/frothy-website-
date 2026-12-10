@@ -96,7 +96,7 @@ Our technicians are trained in pet-specific cleaning protocols that go beyond st
 
         <section className="mb-12">
           <h2 className="text-3xl font-bold text-gray-900 mb-6">Pet Hair Removal Pricing & Booking</h2>
-          <p className="text-gray-700 leading-relaxed whitespace-pre-wrap">Our pet hair removal service starts at $129 for standard sedans and increases based on vehicle size and pet hair severity. This includes extraction, sanitization, odor treatment, and hand detailing. We offer flexible scheduling to accommodate Hollywood residents, and most vehicles are completed within one appointment. For severe cases with multiple pets, we may recommend a thorough detail package for optimal results.</p>
+          <p className="text-gray-700 leading-relaxed whitespace-pre-wrap">Pet hair removal is an add-on priced $15–$50, based on vehicle size and how much hair there is, and can be added to any interior service. For heavier jobs, pair it with Interior Sanitization ($25–$50) or Odor Removal ($30–$75). We offer flexible scheduling to accommodate Hollywood residents, and most vehicles are completed within one appointment. For severe cases with multiple pets, we may recommend a thorough detail package for optimal results.</p>
         </section>
 
         <section className="mb-12">

@@ -19,7 +19,7 @@ const services = [
   {
     icon: Shield,
     title: 'Ceramic Coating',
-    desc: 'Long-term paint protection. Three tiers from $149 to $899.',
+    desc: 'Long-term paint protection. Four tiers from $149 to $1,499.',
     price: 'From $149',
     color: 'bg-frothy-navy/10 text-frothy-navy',
   },

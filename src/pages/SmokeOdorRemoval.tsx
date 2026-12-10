@@ -96,7 +96,7 @@ Smoke particles penetrate deep into upholstery, carpets, air vents, and ventilat
 
         <section className="mb-12">
           <h2 className="text-3xl font-bold text-gray-900 mb-6">Smoke Odor Removal Pricing & Options</h2>
-          <p className="text-gray-700 leading-relaxed whitespace-pre-wrap">Our basic smoke odor removal service starts at $149 for sedans and SUVs, including deep cleaning and enzymatic treatment of all interior surfaces. For severe smoke damage, our premium service includes HVAC system treatment and ozone treatment, starting at $249. Most vehicles show dramatic odor improvement after one service. We guarantee satisfaction or we will retreat your vehicle at no charge.</p>
+          <p className="text-gray-700 leading-relaxed whitespace-pre-wrap">Smoke odor treatment starts at $50 as an add-on to any interior service. For severe smoke damage, we recommend pairing it with an Ozone Treatment ($50–$100) and a Full Interior Extraction ($99–$199). Our Showroom Detail includes ozone odor treatment. Most vehicles show dramatic odor improvement after one service. We guarantee satisfaction or we will retreat your vehicle at no charge.</p>
         </section>
 
         <section className="mb-12">

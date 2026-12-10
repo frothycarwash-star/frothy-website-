@@ -44,7 +44,7 @@ export default function MembershipsSEOContent() {
         </h2>
         <div className="text-frothy-navy/70 text-[15px] leading-relaxed space-y-4 mb-12">
           <p>
-            A car wash membership only makes sense if it actually saves you money and time, so we built our Silver, Gold, and Platinum plans around real usage patterns rather than arbitrary perks. Every plan bundles a set number of full hand washes and details each month at a meaningful discount off our walk-in pricing — Gold members, for example, save roughly $106 a month compared to paying for the same services individually.
+            A car wash membership only makes sense if it actually saves you money and time, so we built our Silver, Gold, and Platinum plans around real usage patterns rather than arbitrary perks. Every plan bundles a set number of full hand washes and details each month at a meaningful discount off our walk-in pricing — Gold members, for example, get 4 Inside & Out washes ($160), a spray wax on each visit ($60), and a Signature Detail ($65) — $285 at walk-in prices for $179, a savings of about $106 a month.
           </p>
           <p>
             Beyond the savings, membership means you never have to think about scheduling a wash around your week. With priority scheduling on Gold and Platinum plans, members skip the regular line and get in and out faster, which matters most for daily commuters and anyone juggling a tight calendar. Your membership also locks in current pricing, so you're protected if our walk-in rates change.

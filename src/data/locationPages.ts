@@ -160,7 +160,7 @@ export const locationPages: Record<string, LocationPageData> = {
       {
         heading: 'Memberships make the extra distance worth it',
         paragraphs: [
-          'For Pembroke Pines customers who commit to a membership, the value adds up quickly — unlimited or discounted hand washes, priority scheduling, and detailing perks that make the slightly longer drive worthwhile compared to a closer but lower-quality automatic wash.',
+          'For Pembroke Pines customers who commit to a membership, the value adds up quickly — bundled hand washes at a discount, priority scheduling, and detailing perks that make the slightly longer drive worthwhile compared to a closer but lower-quality automatic wash.',
           "We also recommend ceramic coating for Pembroke Pines drivers who do a lot of highway miles — it keeps bug splatter, road tar, and sun fade from settling in between visits, so even a 2 to 3 week gap between washes still looks clean.",
         ],
       },

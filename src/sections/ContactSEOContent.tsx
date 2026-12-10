@@ -24,7 +24,7 @@ const faqs = [
   {
     question: 'Is there parking and somewhere to wait?',
     answer:
-      "Yes — there's on-site parking, and our indoor lounge has comfortable seating, free Wi-Fi, and specialty coffee while your car is being washed or detailed. Most hand washes take 15 to 35 minutes, and full details run from about an hour up to a full day for paint correction or ceramic coating, so you're welcome to wait in the lounge, run a quick errand nearby, or work remotely while we take care of your car.",
+      "Yes — there's on-site parking, and our indoor lounge has comfortable seating, free Wi-Fi, and specialty coffee while your car is being washed or detailed. Most hand washes take 20 to 35 minutes, and full details run from about an hour up to a full day for paint correction or ceramic coating, so you're welcome to wait in the lounge, run a quick errand nearby, or work remotely while we take care of your car.",
   },
 ]
 
