@@ -46,12 +46,12 @@ const plans = [
     sedanLink: 'https://square.link/u/TfrwVKKt',
     suvLink: 'https://square.link/u/HCgmJglV',
     xlLink: null as string | null,
-    savings: 'Unlimited full washes + wax + monthly detail',
+    savings: '4 full washes + wax every visit + monthly detail',
     popular: true,
     features: [
       '4× Inside & Out ($40 each · 35 min)',
       'Wax included on exterior each visit',
-      '1× Signature Detail ($65 · 1 hour)',
+      '1× Signature Detail ($65 · 60–90 min)',
       'Deep clean + UV protect + spray wax',
       'Priority scheduling — skip the queue',
     ],
@@ -73,7 +73,7 @@ const plans = [
     savings: 'Premium tier service + executive finish included',
     features: [
       '4× Inside & Out ($40 each · 35 min)',
-      '1× Executive Finish ($95 · 1 hour)',
+      '1× Executive Finish ($95 value)',
       'Shampoo + leather + premium wax + trim restore',
       'Top-tier service included',
       'VIP priority every visit — first in line',

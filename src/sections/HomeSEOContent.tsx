@@ -4,7 +4,7 @@ const faqs = [
   {
     question: 'How much does a hand car wash cost in Hollywood, FL?',
     answer:
-      "Our hand wash packages start at $25 for an exterior-only wash, with our popular Inside & Out package at $40 and our Signature Detail at $65. Ceramic coating packages range from $149 to $899 depending on the tier and length of protection. You can see full current pricing on our Services page.",
+      "Our hand wash packages start at $25 for an exterior-only wash, with our popular Inside & Out package at $40 and our Signature Detail at $65. Ceramic coating packages range from $149 to $1,499 depending on the tier and length of protection. You can see full current pricing on our Services page.",
   },
   {
     question: 'Do I need an appointment, or can I walk in?',
@@ -14,7 +14,7 @@ const faqs = [
   {
     question: 'How long does a hand wash or full detail take?',
     answer:
-      'A standard exterior hand wash typically takes 15 to 20 minutes. Our Inside & Out package runs about 35 minutes, and a full Signature Detail takes roughly an hour. Ceramic coating appointments take longer — generally a few hours to a full day depending on the package — so we recommend booking those in advance.',
+      'A standard exterior hand wash typically takes 20 to 30 minutes. Our Inside & Out package runs about 35 minutes, and a Signature Detail takes about 60 to 90 minutes depending on vehicle size. Ceramic coating appointments take longer — generally a few hours to a full day depending on the package — so we recommend booking those in advance.',
   },
   {
     question: 'Is hand washing actually better than an automatic tunnel wash?',
@@ -69,7 +69,7 @@ export default function HomeSEOContent() {
             Our core hand wash service starts at $25 and includes a full exterior wash, wheel cleaning, and hand dry — done carefully enough that even owners of newer cars and weekend exotics trust us with their paint. For drivers who want more, our Inside &amp; Out package ($40) adds a full interior clean, and our Signature Detail ($65) goes further with a deep clean, UV protection, and spray wax for a showroom-fresh finish that lasts.
           </p>
           <p>
-            Ceramic coating is where Frothy really sets itself apart from a typical Hollywood, FL car wash. Our ceramic coating packages — ranging from $149 to $899 depending on the protection tier — create a hydrophobic, UV-resistant barrier that keeps South Florida&apos;s sun, salt air, and rain spots from damaging your clear coat. It&apos;s a popular upgrade for anyone who parks outdoors regularly or wants their car to hold its value and shine for years rather than months.
+            Ceramic coating is where Frothy really sets itself apart from a typical Hollywood, FL car wash. Our ceramic coating packages — ranging from $149 to $1,499 depending on the protection tier — create a hydrophobic, UV-resistant barrier that keeps South Florida&apos;s sun, salt air, and rain spots from damaging your clear coat. It&apos;s a popular upgrade for anyone who parks outdoors regularly or wants their car to hold its value and shine for years rather than months.
           </p>
           <p>
             What makes Frothy different from other car washes near Hollywood isn&apos;t just the hand wash — it&apos;s the experience around it. Our indoor lounge has comfortable seating, free Wi-Fi, and specialty coffee, so the 15 to 60 minutes your car is being washed feels like a break in your day instead of a chore. We&apos;re not a chain, and we&apos;re not trying to move cars through as fast as possible. We&apos;re a neighborhood spot that wants you to come back — and most of our customers do, which is why our monthly memberships (Silver, Gold, and Platinum, starting at $119/mo) have become one of the most popular ways people wash their car in Hollywood.

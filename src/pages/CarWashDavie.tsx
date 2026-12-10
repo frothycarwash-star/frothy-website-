@@ -24,7 +24,7 @@ export default function CarWashDavie() {
     },
     {
       q: `Is the Gold membership sufficient for Davie weather?`,
-      a: `For most Davie drivers, Gold membership ($79.99/month) provides ideal protection with unlimited washes and monthly wax treatment.`
+      a: `For most Davie drivers, Gold membership ($179/month) provides ideal protection with four Inside & Out washes, wax on every visit, and a monthly Signature Detail.`
     },
     {
       q: `Do you offer interior protection for Davie humidity?`,
@@ -96,7 +96,7 @@ Davie proximity to Fort Lauderdale, combined with its tropical climate, means ve
 
         <section className="mb-12">
           <h2 className="text-3xl font-bold text-gray-900 mb-6">Davie Membership Options</h2>
-          <p className="text-gray-700 leading-relaxed whitespace-pre-wrap">Our Silver membership ($39.99/month) provides two full washes and two exterior touch-ups monthly—perfect for basic Davie vehicle maintenance. Gold membership ($79.99/month) offers unlimited washes, monthly wax treatment, and monthly detail service. Platinum membership ($119.99/month) includes all benefits plus ceramic-enhanced protection and priority scheduling. For Davie residents washing frequently, memberships provide exceptional value while ensuring your vehicle receives consistent professional care.</p>
+          <p className="text-gray-700 leading-relaxed whitespace-pre-wrap">Our Silver membership ($119/month) provides two Inside & Out washes and two exterior washes monthly—perfect for basic Davie vehicle maintenance. Gold membership ($179/month) offers four Inside & Out washes with wax on every visit, a monthly Signature Detail, and priority scheduling. Platinum membership ($229/month) includes four Inside & Out washes, a monthly Executive Finish, and VIP priority. For Davie residents washing frequently, memberships provide exceptional value while ensuring your vehicle receives consistent professional care.</p>
         </section>
 
         <section className="mb-12">

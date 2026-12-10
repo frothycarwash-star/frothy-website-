@@ -57,7 +57,7 @@ const basicWashes = [
 const detailPackages = [
   {
     name: 'Signature Detail',
-    tagline: 'Deep clean + UV protect + spray wax · ~1 hour',
+    tagline: 'Deep clean + UV protect + spray wax · 60–90 min',
     sedanPrice: 65,
     suvPrice: 75,
     xlPrice: 90,
