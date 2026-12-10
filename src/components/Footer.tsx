@@ -197,6 +197,13 @@ export default function Footer() {
               Privacy Policy
             </Link>
             <span className="text-frothy-foam/20 text-xs">|</span>
+            <a
+              href="/llms.txt"
+              className="text-frothy-foam/60 text-xs hover:text-frothy-yellow transition-colors"
+            >
+              AI Summary
+            </a>
+            <span className="text-frothy-foam/20 text-xs">|</span>
             <p className="text-frothy-foam/60 text-xs">
               Hand Wash · Coffee · Lounge
             </p>
