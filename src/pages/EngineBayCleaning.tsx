@@ -96,7 +96,7 @@ Over time, engine bays accumulate grease, dirt, oil residue, and grime that not 
 
         <section className="mb-12">
           <h2 className="text-3xl font-bold text-gray-900 mb-6">Engine Bay Cleaning Pricing & Booking</h2>
-          <p className="text-gray-700 leading-relaxed whitespace-pre-wrap">Our engine bay cleaning service starts at $99 for standard vehicles and increases based on engine size and grime severity. This includes full degreasing, pressure washing, drying, and shine treatment. For heavily soiled engines or those requiring additional detailed work, we offer enhanced packages starting at $149. Most engine bay cleanings are completed within 1-2 hours. Schedule your appointment today.</p>
+          <p className="text-gray-700 leading-relaxed whitespace-pre-wrap">Engine bay detailing starts at $30 as an add-on to any wash or detail, with pricing based on engine size and grime severity. This includes degreasing, rinsing, drying, and shine treatment. An engine bay wipe-down is also included in our Executive Finish and higher detail packages. Most engine bay cleanings are completed within 1-2 hours. Schedule your appointment today.</p>
         </section>
 
         <section className="mb-12">

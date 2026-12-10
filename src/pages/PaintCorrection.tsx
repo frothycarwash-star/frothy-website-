@@ -46,7 +46,7 @@ export default function PaintCorrection() {
         name: 'How much does paint correction cost?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Pricing starts at $150 for one-stage correction. Two-stage correction ranges from $250-$400 depending on vehicle size and damage severity. Call for a free quote.'
+          text: 'One-step polish runs $150–$300, two-step paint correction $300–$700, and three-step correction $700–$1,500, depending on vehicle size and damage severity. Call for a free quote.'
         }
       }
     ]
@@ -104,7 +104,7 @@ export default function PaintCorrection() {
               { q: 'Will paint correction remove all scratches?', a: 'Paint correction removes light to moderate scratches and swirl marks. Deep scratches that go through the clear coat may need touch-up paint.' },
               { q: 'How long does paint correction take?', a: 'One-stage correction takes 4-6 hours. Two-stage correction takes 8-12 hours. We typically complete it in one day.' },
               { q: 'Can I get paint correction with ceramic coating?', a: 'Yes — in fact, we recommend it. Paint correction prepares your surface perfectly for ceramic coating.' },
-              { q: 'How much does paint correction cost?', a: 'Pricing starts at $150 for one-stage. Two-stage ranges $250-$400 depending on vehicle size. Call for a free quote.' }
+              { q: 'How much does paint correction cost?', a: 'One-step polish runs $150–$300, two-step correction $300–$700, and three-step correction $700–$1,500, depending on vehicle size and damage. Call for a free quote.' }
             ].map((faq, i) => (
               <details key={i} className="bg-white p-4 rounded border border-gray-200 hover:border-blue-400">
                 <summary className="font-bold text-gray-900 cursor-pointer">{faq.q}</summary>

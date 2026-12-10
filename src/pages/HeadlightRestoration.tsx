@@ -96,7 +96,7 @@ Restoring your headlights is one of the most dramatic improvements you can make 
 
         <section className="mb-12">
           <h2 className="text-3xl font-bold text-gray-900 mb-6">Headlight Restoration Pricing & Warranty</h2>
-          <p className="text-gray-700 leading-relaxed whitespace-pre-wrap">Our headlight restoration service is priced per pair starting at $99 for standard sedans. SUVs and vehicles with larger headlight assemblies start at $129. All headlight restoration services include our protective clear coat treatment. Most headlights show dramatic improvement, with many returning to near-original clarity. We stand behind our work and provide guidance on maintaining your restored headlights long-term.</p>
+          <p className="text-gray-700 leading-relaxed whitespace-pre-wrap">Headlight restoration is priced per pair starting at $50, with larger headlight assemblies priced higher, and can be added to any wash or detail. Taillight restoration is also available ($50–$100). All headlight restoration services include our protective clear coat treatment. Most headlights show dramatic improvement, with many returning to near-original clarity. We stand behind our work and provide guidance on maintaining your restored headlights long-term.</p>
         </section>
 
         <section className="mb-12">
