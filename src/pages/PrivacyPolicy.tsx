@@ -343,7 +343,7 @@ export default function PrivacyPolicy() {
 
         <Section id="third-party-links" title="10. Links to Other Sites">
           <p>
-            Our site links to third-party services such as Google Maps, Google reviews, Instagram, and TikTok.
+            Our site links to third-party services such as Google Maps, Google reviews, Instagram, TikTok, Facebook, YouTube, and LinkedIn.
             We are not responsible for the privacy practices of those sites, and we encourage you to read their
             policies.
           </p>
