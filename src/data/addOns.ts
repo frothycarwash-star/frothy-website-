@@ -16,7 +16,7 @@ export const interiorAddOns: AddOnItem[] = [
   { name: 'Headliner Cleaning', price: '$40–$80' },
   { name: 'Steam Cleaning', price: '$50–$150' },
   { name: 'Interior Sanitization', price: '$25–$50' },
-  { name: 'Mold Remediation', price: '$100–$300' },
+  { name: 'Mold Remediation', price: '$300–$1,800' },
 ]
 
 export const exteriorAddOns: AddOnItem[] = [
