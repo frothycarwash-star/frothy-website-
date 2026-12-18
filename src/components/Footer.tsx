@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import type { ComponentType, SVGProps } from 'react'
 import { Phone, Mail, MapPin, Clock } from 'lucide-react'
+import { GIFT_CARD_URL } from './Navbar'
 
 const serviceLinks = [
   { label: 'Hand Wash', to: '/services' },
@@ -177,6 +178,16 @@ export default function Footer() {
                   </Link>
                 </li>
               ))}
+              <li>
+                <a
+                  href={GIFT_CARD_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-frothy-foam/60 text-sm hover:text-frothy-yellow transition-colors"
+                >
+                  Buy a Gift Card
+                </a>
+              </li>
             </ul>
             <h4 className="text-frothy-yellow text-xs font-bold tracking-[0.15em] uppercase mb-5">
               Nearby Areas
