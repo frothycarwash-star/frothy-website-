@@ -177,10 +177,6 @@
 }
 
 @layer utilities {
-  /* Directional icons point the other way in right-to-left languages. */
-  [dir='rtl'] :is(.lucide-arrow-right, .lucide-chevron-right, .lucide-chevron-left) {
-    transform: scaleX(-1);
-  }
   .scrollbar-hide {
     -ms-overflow-style: none;
     scrollbar-width: none;
@@ -188,4 +184,10 @@
   .scrollbar-hide::-webkit-scrollbar {
     display: none;
   }
+}
+
+/* Directional icons point the other way in right-to-left languages. Kept out of
+   @layer: Tailwind drops layered rules whose classes it can't find in src/. */
+[dir='rtl'] :is(.lucide-arrow-right, .lucide-chevron-right, .lucide-chevron-left) {
+  transform: scaleX(-1);
 }
