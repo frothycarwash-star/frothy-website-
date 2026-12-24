@@ -1,5 +1,7 @@
 import { useSEO } from '../hooks/useSEO'
 import { Link } from 'react-router-dom'
+import { DEFAULT_LOCALE } from '../i18n/config'
+import { getLocale } from '../i18n/translate'
 import { Mail, Phone, MapPin } from 'lucide-react'
 
 const LAST_UPDATED = 'August 21, 2026'
@@ -27,6 +29,11 @@ export default function PrivacyPolicy() {
         <div className="max-w-3xl mx-auto">
           <h1 className="text-4xl md:text-5xl font-bold mb-3">Privacy Policy</h1>
           <p className="text-frothy-foam/70">Last updated: {LAST_UPDATED}</p>
+          {getLocale() !== DEFAULT_LOCALE && (
+            <p className="mt-3 text-sm text-frothy-foam/70">
+              This translation is provided for convenience. If it differs from the English version, the English version applies.
+            </p>
+          )}
         </div>
       </section>
 
@@ -135,7 +142,7 @@ export default function PrivacyPolicy() {
             understand how it is used, and to measure the performance of our advertising. Broadly, these fall
             into three groups:
           </p>
-          <ul className="list-disc pl-6 space-y-2">
+          <ul className="list-disc ps-6 space-y-2">
             <li>
               <strong>Strictly necessary</strong> &mdash; required for the site to load and function correctly.
             </li>
@@ -157,7 +164,7 @@ export default function PrivacyPolicy() {
         </Section>
 
         <Section id="how-we-use" title="3. How We Use Your Information">
-          <ul className="list-disc pl-6 space-y-2">
+          <ul className="list-disc ps-6 space-y-2">
             <li>To respond to your enquiry and schedule, confirm, or follow up on a booking.</li>
             <li>To provide the car wash, detailing, ceramic coating, or membership services you request.</li>
             <li>To operate, secure, maintain, and improve our website.</li>
@@ -182,8 +189,8 @@ export default function PrivacyPolicy() {
             <table className="w-full text-sm border border-gray-200 rounded-lg overflow-hidden">
               <thead className="bg-gray-50">
                 <tr>
-                  <th className="text-left px-4 py-3 font-semibold text-gray-900 border-b border-gray-200">Provider</th>
-                  <th className="text-left px-4 py-3 font-semibold text-gray-900 border-b border-gray-200">What it does</th>
+                  <th className="text-start px-4 py-3 font-semibold text-gray-900 border-b border-gray-200">Provider</th>
+                  <th className="text-start px-4 py-3 font-semibold text-gray-900 border-b border-gray-200">What it does</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-gray-200">
@@ -242,7 +249,7 @@ export default function PrivacyPolicy() {
             Google ones, since Google is where most of our measurement happens; other platforms provide their
             own settings:
           </p>
-          <ul className="list-disc pl-6 space-y-2">
+          <ul className="list-disc ps-6 space-y-2">
             <li>
               <a
                 href="https://myadcenter.google.com/"

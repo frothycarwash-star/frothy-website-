@@ -62,7 +62,7 @@ export default function SmokeOdorRemoval() {
               Book Now
             </button>
             <a href="tel:+19545103073" className="bg-white/20 text-white px-8 py-3 rounded-lg font-bold hover:bg-white/30">
-              <Phone className="w-4 h-4 inline mr-2" /> Call (954) 510-3073
+              <Phone className="w-4 h-4 inline me-2" /> Call (954) 510-3073
             </a>
           </div>
         </div>

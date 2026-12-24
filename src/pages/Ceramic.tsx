@@ -249,7 +249,7 @@ export default function Ceramic() {
                 <details key={idx} className="bg-white p-6 rounded-lg border-2 border-gray-100 hover:border-frothy-blue cursor-pointer group">
                   <summary className="font-bold text-frothy-navy group-hover:text-frothy-blue flex items-center justify-between">
                     {faq.question}
-                    <span className="text-frothy-blue ml-4">▼</span>
+                    <span className="text-frothy-blue ms-4">▼</span>
                   </summary>
                   <p className="text-frothy-navy/70 mt-4 leading-relaxed text-sm">{faq.answer}</p>
                 </details>

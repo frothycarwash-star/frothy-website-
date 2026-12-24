@@ -22,7 +22,7 @@ export default function Hero() {
             className="w-full h-full object-cover"
           />
           {/* Gradient Overlay */}
-          <div className="absolute inset-0 bg-gradient-to-r from-frothy-navy via-frothy-navy/85 to-frothy-navy/40" />
+          <div className="absolute inset-0 bg-gradient-to-r rtl:bg-gradient-to-l from-frothy-navy via-frothy-navy/85 to-frothy-navy/40" />
           {/* Bottom fade */}
           <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-frothy-navy to-transparent" />
         </div>
@@ -91,7 +91,7 @@ export default function Hero() {
 
             {/* Right Column - Stats Card */}
             <div className="hidden lg:block">
-              <div className="bg-white/[0.06] backdrop-blur-md border border-white/[0.12] rounded-2xl p-8 max-w-sm ml-auto">
+              <div className="bg-white/[0.06] backdrop-blur-md border border-white/[0.12] rounded-2xl p-8 max-w-sm ms-auto">
                 <div className="mb-6">
                   <p className="font-heading text-2xl text-frothy-yellow mb-1">
                     Full Steam Ahead&trade;

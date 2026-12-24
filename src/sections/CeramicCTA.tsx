@@ -83,7 +83,7 @@ export default function CeramicCTA() {
               />
             </div>
             {/* Floating price tag */}
-            <div className="absolute -bottom-4 -left-4 bg-frothy-navy text-frothy-yellow rounded-xl px-5 py-3 shadow-lg">
+            <div className="absolute -bottom-4 -start-4 bg-frothy-navy text-frothy-yellow rounded-xl px-5 py-3 shadow-lg">
               <p className="text-xs text-frothy-foam/60">Starting at</p>
               <p className="font-heading text-2xl">$149</p>
             </div>

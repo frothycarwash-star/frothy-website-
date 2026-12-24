@@ -8,6 +8,7 @@
     "build": "tsc -b && vite build && vite build --ssr scripts/ssr-entry.tsx --outDir dist-ssr && node scripts/prerender.mjs",
     "lint": "eslint .",
     "preview": "vite preview",
+    "i18n:check": "node scripts/i18n-check.mjs",
     "test": "tsc -p tsconfig.test.json && node --test \"build-test/**/*.test.js\""
   },
   "dependencies": {

@@ -1,4 +1,6 @@
 import { Star, Quote } from 'lucide-react'
+import { DEFAULT_LOCALE } from '../i18n/config'
+import { getLocale } from '../i18n/translate'
 
 const reviews = [
   {
@@ -38,6 +40,9 @@ export default function Reviews() {
           <h2 className="font-heading text-3xl sm:text-4xl lg:text-[42px] text-frothy-yellow leading-tight">
             Hollywood loves Frothy.
           </h2>
+          {getLocale() !== DEFAULT_LOCALE && (
+            <p className="mt-3 text-sm text-frothy-foam/60">Reviews are translated from English.</p>
+          )}
         </div>
 
         {/* Reviews Grid */}
@@ -52,7 +57,7 @@ export default function Reviews() {
                 {[...Array(review.rating)].map((_, j) => (
                   <Star key={j} className="w-4 h-4 fill-amber-400 text-amber-400" />
                 ))}
-                <span className="text-white/60 text-xs ml-2">{review.date}</span>
+                <span className="text-white/60 text-xs ms-2">{review.date}</span>
               </div>
 
               {/* Quote */}
@@ -88,7 +93,7 @@ export default function Reviews() {
             </div>
             <span className="text-frothy-foam font-semibold text-sm">5.0</span>
             <span className="text-frothy-foam/60 text-xs">380 Reviews</span>
-            <span className="text-frothy-blue text-xs font-bold group-hover:underline ml-1">View →</span>
+            <span className="text-frothy-blue text-xs font-bold group-hover:underline ms-1">View →</span>
           </a>
           <a
             href={googleReviewsURL}
