@@ -24,7 +24,7 @@ const faqs = [
   {
     question: 'What areas does Frothy Carwash Lounge serve?',
     answer:
-      'We&rsquo;re based in Hollywood, FL and regularly serve customers from Hallandale Beach, Aventura, Dania Beach, and Pembroke Pines. Most of our customers from these areas are within a 10 to 20 minute drive. See our location pages for directions from each city.',
+      "We're based in Hollywood, FL and regularly serve customers from Hallandale Beach, Aventura, Dania Beach, and Pembroke Pines. Most of our customers from these areas are within a 10 to 20 minute drive. See our location pages for directions from each city.",
   },
   {
     question: 'Do you offer memberships or recurring wash plans?',
@@ -42,7 +42,7 @@ export default function HomeSEOContent() {
       name: item.question,
       acceptedAnswer: {
         '@type': 'Answer',
-        text: item.answer.replace('&rsquo;', "'"),
+        text: item.answer,
       },
     })),
   }
@@ -86,10 +86,7 @@ export default function HomeSEOContent() {
           {faqs.map((item) => (
             <div key={item.question} className="bg-white rounded-xl shadow-card p-5">
               <h3 className="text-frothy-navy font-bold text-base mb-2">{item.question}</h3>
-              <p
-                className="text-frothy-navy/70 text-sm leading-relaxed"
-                dangerouslySetInnerHTML={{ __html: item.answer }}
-              />
+              <p className="text-frothy-navy/70 text-sm leading-relaxed">{item.answer}</p>
             </div>
           ))}
         </div>

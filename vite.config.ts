@@ -4,7 +4,8 @@ import { defineConfig } from "vite"
 
 // https://vite.dev/config/
 export default defineConfig({
-  plugins: [react()],
+  // Text in JSX is translated by src/i18n/jsx-runtime.ts.
+  plugins: [react({ jsxImportSource: '@/i18n' })],
   server: {
     port: 3000,
   },

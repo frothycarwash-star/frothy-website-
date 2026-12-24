@@ -119,7 +119,7 @@ function ServiceCard({ service, vehicle, onBook }: { service: typeof basicWashes
           <span className={`font-heading text-3xl font-bold ${service.featured ? 'text-white' : 'text-frothy-yellow'}`}>
             ${price}
           </span>
-          <span className={`text-sm ml-2 ${service.featured ? 'text-white/60' : 'text-frothy-foam/60'}`}>
+          <span className={`text-sm ms-2 ${service.featured ? 'text-white/60' : 'text-frothy-foam/60'}`}>
             {vehicle === 'sedan' ? 'sedan' : vehicleLabels[vehicle]}
           </span>
         </div>
@@ -166,7 +166,7 @@ function AddOnTable({ title, items, onBook }: { title: string; items: { name: st
               <button
                 key={item.name}
                 onClick={() => onBook(item.name, item.price)}
-                className={`w-full flex items-center justify-between py-2 px-3 rounded-lg text-left hover:bg-frothy-blue/10 transition-colors ${i % 2 === 0 ? 'bg-frothy-foam/50' : ''}`}
+                className={`w-full flex items-center justify-between py-2 px-3 rounded-lg text-start hover:bg-frothy-blue/10 transition-colors ${i % 2 === 0 ? 'bg-frothy-foam/50' : ''}`}
               >
                 <span className="text-sm font-medium text-frothy-navy">{item.name}</span>
                 <span className="text-sm font-bold text-frothy-blue">{item.price}</span>

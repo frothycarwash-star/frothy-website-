@@ -1,4 +1,6 @@
 import { useEffect } from 'react'
+import { DEFAULT_LOCALE, LOCALES, langTag, localeInfo, localizePath } from '../i18n/config'
+import { getLocale, t } from '../i18n/translate'
 
 interface SEOProps {
   title: string
@@ -12,7 +14,9 @@ const SITE_NAME = 'Frothy Carwash Lounge'
 const DEFAULT_OG_IMAGE = '/images/hand-car-wash-hollywood-fl.webp'
 const BASE_URL = 'https://frothycarwash.com'
 
-export function useSEO({ title, description, canonical, ogImage, noindex }: SEOProps) {
+export function useSEO({ title: rawTitle, description: rawDescription, canonical, ogImage, noindex }: SEOProps) {
+  const title = t(rawTitle)
+  const description = t(rawDescription)
   useEffect(() => {
     // Title
     document.title = title
@@ -57,7 +61,23 @@ export function useSEO({ title, description, canonical, ogImage, noindex }: SEOP
 
     // Canonical
     if (canonical) {
-      setLink('canonical', `${BASE_URL}${canonical}`)
+      setLink('canonical', `${BASE_URL}${localizePath(canonical, getLocale())}`)
+      setMeta('meta[property="og:url"]', 'property=og:url', `${BASE_URL}${localizePath(canonical, getLocale())}`)
+    }
+
+    // Language alternates
+    setMeta('meta[property="og:locale"]', 'property=og:locale', localeInfo(getLocale()).ogLocale)
+    document.querySelectorAll('link[rel="alternate"][hreflang]').forEach((el) => el.remove())
+    if (canonical && !noindex) {
+      const addAlternate = (hreflang: string, path: string) => {
+        const el = document.createElement('link')
+        el.setAttribute('rel', 'alternate')
+        el.setAttribute('hreflang', hreflang)
+        el.setAttribute('href', `${BASE_URL}${path}`)
+        document.head.appendChild(el)
+      }
+      LOCALES.forEach(({ code }) => addAlternate(langTag(code), localizePath(canonical, code)))
+      addAlternate('x-default', localizePath(canonical, DEFAULT_LOCALE))
     }
 
     // Robots (noindex for utility pages like 404)

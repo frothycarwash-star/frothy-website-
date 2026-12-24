@@ -192,7 +192,7 @@ export default function Gallery() {
         >
           <button
             onClick={() => setLightbox(null)}
-            className="absolute top-6 right-6 text-white/80 hover:text-white"
+            className="absolute top-6 end-6 text-white/80 hover:text-white"
             aria-label="Close"
           >
             <X className="w-8 h-8" />

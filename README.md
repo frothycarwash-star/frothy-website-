@@ -71,3 +71,13 @@ export default defineConfig([
   },
 ])
 ```
+
+## Languages
+
+English is at `/`; Spanish, Portuguese, Russian and Hebrew are at `/es`, `/pt`, `/ru` and `/he`.
+
+- Pages are written in plain English. `src/i18n/jsx-runtime.ts` swaps in the translation as text is rendered.
+- Translations live in `src/i18n/locales/<code>.json`, keyed by the exact English text.
+- **After changing any English text, update the matching key in each file.** Until then that text shows in English.
+- `npm run i18n:check` lists anything untranslated. Text that should stay as is goes in `src/i18n/ignore.json`.
+- Booking requests are always sent in English, whatever language the customer used.

@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { Menu, X, Phone, Gift } from 'lucide-react'
+import LanguageSwitcher from './LanguageSwitcher'
 
 export const GIFT_CARD_URL = 'https://app.squareup.com/gift/ML9FWGY8XYAP8/order'
 
@@ -54,18 +55,18 @@ export default function Navbar() {
               <span className="text-frothy-yellow font-body font-bold text-lg tracking-wide group-hover:scale-105 transition-transform">
                 FROTHY
               </span>
-              <span className="hidden sm:inline text-frothy-yellow/60 text-xs tracking-[0.15em] uppercase font-medium">
+              <span className="hidden sm:inline whitespace-nowrap text-frothy-yellow/60 text-xs tracking-[0.15em] uppercase font-medium">
                 Carwash Lounge
               </span>
             </Link>
 
             {/* Desktop Nav */}
-            <div className="hidden lg:flex items-center gap-6 xl:gap-8">
+            <div className="hidden xl:flex items-center gap-5 2xl:gap-8">
               {navLinks.map((link) => (
                 <Link
                   key={link.href}
                   to={link.href}
-                  className={`text-sm font-medium transition-colors hover:text-frothy-yellow ${
+                  className={`whitespace-nowrap text-sm font-medium transition-colors hover:text-frothy-yellow ${
                     location.pathname === link.href
                       ? 'text-frothy-yellow'
                       : 'text-white/80'
@@ -90,23 +91,27 @@ export default function Navbar() {
                 <Phone className="w-4 h-4" />
                 Call Now
               </a>
+              <LanguageSwitcher />
             </div>
 
-            {/* Mobile Menu Button */}
-            <button
-              onClick={() => setIsOpen(!isOpen)}
-              className="lg:hidden p-2 text-frothy-yellow"
-              aria-label="Toggle menu"
-            >
-              {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
-            </button>
+            <div className="xl:hidden flex items-center gap-2">
+              <LanguageSwitcher />
+              {/* Mobile Menu Button */}
+              <button
+                onClick={() => setIsOpen(!isOpen)}
+                className="p-2 text-frothy-yellow"
+                aria-label="Toggle menu"
+              >
+                {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+              </button>
+            </div>
           </div>
         </div>
       </nav>
 
       {/* Mobile Menu Overlay */}
       <div
-        className={`fixed inset-0 z-40 bg-frothy-navy transition-all duration-300 lg:hidden ${
+        className={`fixed inset-0 z-40 bg-frothy-navy transition-all duration-300 xl:hidden ${
           isOpen ? 'opacity-100 visible' : 'opacity-0 invisible'
         }`}
       >

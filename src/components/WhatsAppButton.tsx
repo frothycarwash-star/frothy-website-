@@ -1,17 +1,18 @@
+import { t } from '../i18n/translate'
+import { whatsappUrl } from '../lib/whatsapp'
+
 export default function WhatsAppButton() {
-  const phoneNumber = '19545103073'
   const message = 'Hi Frothy Car Wash! I would like information about your car wash and detailing services.'
-  const encodedMessage = encodeURIComponent(message)
-  const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodedMessage}`
+  const href = whatsappUrl(t(message).replace(/[\u2066\u2069]/g, ''))
 
   return (
     <a
-      href={whatsappUrl}
+      href={href}
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Chat with Frothy Car Wash on WhatsApp"
       className="
-        fixed bottom-6 right-6 z-50
+        fixed bottom-6 end-6 z-50
         flex h-14 w-14 items-center justify-center
         rounded-full bg-green-500 text-white
         shadow-lg transition hover:scale-105 hover:bg-green-600

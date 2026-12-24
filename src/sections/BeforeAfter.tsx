@@ -39,6 +39,7 @@ function ComparisonSlider({ before, after, label }: { before: string; after: str
 
   return (
     <div
+      dir="ltr" // drag position is measured from the left edge
       className="relative w-full aspect-[3/2] rounded-2xl overflow-hidden cursor-col-resize select-none shadow-card"
       onMouseMove={handleMouseMove}
       onMouseUp={() => setIsDragging(false)}

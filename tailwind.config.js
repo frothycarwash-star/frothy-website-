@@ -59,8 +59,8 @@ module.exports = {
         },
       },
       fontFamily: {
-        heading: ["'Montagu Slab'", "serif"],
-        body: ["'DM Sans'", "sans-serif"],
+        heading: ["'Montagu Slab'", "'Roboto Slab'", "'Frank Ruhl Libre'", "serif"],
+        body: ["'DM Sans'", "'Rubik'", "sans-serif"],
       },
       borderRadius: {
         xl: "calc(var(--radius) + 4px)",

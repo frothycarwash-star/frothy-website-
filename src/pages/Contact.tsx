@@ -1,6 +1,22 @@
 import { Phone, Mail, MapPin, Clock } from 'lucide-react'
 import { useState } from 'react'
 import BookingModal from '../components/BookingModal'
+import { sendEvent } from '../lib/conversionTracking'
+import { whatsappUrl } from '../lib/whatsapp'
+
+// Opens WhatsApp with the visitor's message typed in; they press send there.
+function sendQuickMessage(e: React.FormEvent<HTMLFormElement>) {
+  e.preventDefault()
+  const data = new FormData(e.currentTarget)
+  const field = (name: string) => String(data.get(name) ?? '').trim()
+  const email = field('email')
+  const url = whatsappUrl(
+    [`Website message from ${field('name')}`, ...(email ? [`Email: ${email}`] : []), '', field('message')].join('\n'),
+  )
+  sendEvent('contact_whatsapp', { link_url: 'contact_form', page_path: window.location.pathname })
+  // Some browsers block new tabs; fall back to opening WhatsApp in this one.
+  if (!window.open(url, '_blank')) window.location.href = url
+}
 
 export default function Contact() {
   const [bookingOpen, setBookingOpen] = useState(false)
@@ -118,18 +134,23 @@ export default function Contact() {
               {/* Message */}
               <div className="bg-frothy-navy-light p-8 rounded-xl">
                 <h3 className="text-xl font-bold text-white mb-4">Quick Message</h3>
-                <form className="space-y-4">
+                <form className="space-y-4" onSubmit={sendQuickMessage}>
                   <input
                     type="text"
+                    name="name"
+                    required
                     placeholder="Your Name"
                     className="w-full px-4 py-3 rounded-lg bg-frothy-navy border border-gray-600 text-white placeholder-gray-500 focus:outline-none focus:border-frothy-blue"
                   />
                   <input
                     type="email"
-                    placeholder="Your Email"
+                    name="email"
+                    placeholder="Your Email (optional)"
                     className="w-full px-4 py-3 rounded-lg bg-frothy-navy border border-gray-600 text-white placeholder-gray-500 focus:outline-none focus:border-frothy-blue"
                   />
                   <textarea
+                    name="message"
+                    required
                     placeholder="Your Message"
                     rows={4}
                     className="w-full px-4 py-3 rounded-lg bg-frothy-navy border border-gray-600 text-white placeholder-gray-500 focus:outline-none focus:border-frothy-blue resize-none"
@@ -138,7 +159,7 @@ export default function Contact() {
                     type="submit"
                     className="w-full px-6 py-3 bg-frothy-blue text-frothy-navy font-bold rounded-lg hover:bg-frothy-blue/90 transition"
                   >
-                    Send Message
+                    Send on WhatsApp
                   </button>
                 </form>
               </div>
