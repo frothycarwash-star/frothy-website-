@@ -2,27 +2,25 @@ import { Star, Quote } from 'lucide-react'
 import { DEFAULT_LOCALE } from '../i18n/config'
 import { getLocale } from '../i18n/translate'
 
+// Excerpts from real Google reviews. Keep in step with the schema in index.html.
 const reviews = [
   {
-    text: "Absolutely the best car wash experience I've had. The comfort area feels very VIP — they have massage chairs, a lounge area, and free beverages. The staff is attentive, professional, and the washing is thorough.",
-    author: 'breynner yt',
-    location: 'Local Guide',
+    text: 'I booked a full day detail and couldn’t be happier with the result.',
+    author: 'Zak Fisher',
+    source: 'Local Guide on Google',
     rating: 5,
-    date: 'a month ago',
   },
   {
-    text: "Amazing service from start to finish. The staff was professional, fast, and paid attention to every detail. The facility is clean and modern with great amenities.",
-    author: 'Serhiy Yuryk',
-    location: 'Hollywood, FL',
+    text: 'Very professional and the waiting area was so cozy.',
+    author: 'Precious Momentums',
+    source: 'Google review',
     rating: 5,
-    date: 'a month ago',
   },
   {
-    text: "Very amazing work! This is hands down the best Carwash I've come across, the staff are highly knowledgeable and friendly.",
-    author: 'GanjaFb',
-    location: 'Hollywood, FL',
+    text: 'This place was tremendous. Just did a spectacular job detailing my car.',
+    author: 'Sensei Gerry Knapton',
+    source: 'Local Guide on Google',
     rating: 5,
-    date: '3 months ago',
   },
 ]
 
@@ -57,7 +55,6 @@ export default function Reviews() {
                 {[...Array(review.rating)].map((_, j) => (
                   <Star key={j} className="w-4 h-4 fill-amber-400 text-amber-400" />
                 ))}
-                <span className="text-white/60 text-xs ms-2">{review.date}</span>
               </div>
 
               {/* Quote */}
@@ -70,7 +67,7 @@ export default function Reviews() {
               <div className="flex items-center justify-between pt-4 border-t border-white/[0.08]">
                 <div>
                   <p className="text-frothy-foam font-semibold text-sm">{review.author}</p>
-                  <p className="text-frothy-foam/60 text-xs">{review.location}</p>
+                  <p className="text-frothy-foam/60 text-xs">{review.source}</p>
                 </div>
               </div>
             </div>
@@ -92,7 +89,7 @@ export default function Reviews() {
               ))}
             </div>
             <span className="text-frothy-foam font-semibold text-sm">5.0</span>
-            <span className="text-frothy-foam/60 text-xs">380 Reviews</span>
+            <span className="text-frothy-foam/60 text-xs">384 Reviews</span>
             <span className="text-frothy-blue text-xs font-bold group-hover:underline ms-1">View →</span>
           </a>
           <a

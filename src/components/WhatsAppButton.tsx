@@ -1,14 +1,13 @@
 import { t } from '../i18n/translate'
+import { whatsappUrl } from '../lib/whatsapp'
 
 export default function WhatsAppButton() {
-  const phoneNumber = '19545103073'
   const message = 'Hi Frothy Car Wash! I would like information about your car wash and detailing services.'
-  const encodedMessage = encodeURIComponent(t(message).replace(/[\u2066\u2069]/g, ''))
-  const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodedMessage}`
+  const href = whatsappUrl(t(message).replace(/[\u2066\u2069]/g, ''))
 
   return (
     <a
-      href={whatsappUrl}
+      href={href}
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Chat with Frothy Car Wash on WhatsApp"
