@@ -1,6 +1,6 @@
 import { useSEO, PAGE_SEO } from '../hooks/useSEO'
 import { useState } from 'react'
-import { Check, Phone, ArrowRight, Droplets, Sun, Shield, Sparkles } from 'lucide-react'
+import { Check, Info, X, Phone, ArrowRight, Droplets, Sun, Shield, Sparkles } from 'lucide-react'
 import BreadcrumbNav from '../components/BreadcrumbNav'
 import BookingModal from '../components/BookingModal'
 import RelatedLinks from '../components/RelatedLinks'
@@ -8,10 +8,11 @@ import CeramicSEOContent from '../sections/CeramicSEOContent'
 
 const tiers = [
   {
-    tier: 'Entry Level · Spray Protection',
+    tier: 'For Cars Already Ceramic Coated',
     name: 'Ceramic Spray Sealant',
     price: '$149',
-    features: ['Sedan $149 · SUV $169 · XL SUV $189', 'Spray-applied ceramic sealant', 'Hydrophobic water beading', 'UV ray protection', 'Enhanced gloss finish', 'Paint prep included', 'Great for daily drivers'],
+    features: ['Sedan $149 · SUV $169 · XL SUV $189', 'Spray-applied ceramic sealant', 'Hydrophobic water beading', 'UV ray protection', 'Enhanced gloss finish', 'Helps your existing coating last longer'],
+    note: "Made for cars that already have a ceramic coating. It enhances your existing coating and helps it last longer. We don't recommend it for cars without a ceramic coating.",
     featured: false,
     span: true,
   },
@@ -20,6 +21,7 @@ const tiers = [
     name: 'Ceramic Coating — 1 Year',
     price: '$299–$499',
     features: ['1-year ceramic coating', 'Hydrophobic formula', 'UV + oxidation protection', 'Chemical resistance', 'Paint decontamination prep', 'Full exterior coat'],
+    excluded: 'Paint correction not included',
     featured: false,
     span: false,
   },
@@ -150,6 +152,12 @@ export default function Ceramic() {
                 <p className="font-heading text-4xl text-white font-bold">{tier.price}</p>
               </div>
               <div className="bg-white p-6">
+                {tier.note && (
+                  <p className="flex items-start gap-2.5 bg-frothy-cream border border-frothy-navy/10 rounded-xl px-4 py-3 mb-5 text-sm font-semibold text-frothy-navy">
+                    <Info className="w-4 h-4 mt-0.5 text-frothy-blue flex-shrink-0" />
+                    <span>{tier.note}</span>
+                  </p>
+                )}
                 <ul className={`grid sm:grid-cols-2 gap-2.5 mb-6 ${tier.span ? 'lg:grid-cols-3' : ''}`}>
                   {tier.features.map((f) => (
                     <li key={f} className="flex items-center gap-2.5 text-sm text-frothy-navy/80">
@@ -198,6 +206,12 @@ export default function Ceramic() {
                         {f}
                       </li>
                     ))}
+                    {tier.excluded && (
+                      <li className="flex items-center gap-2.5 text-sm text-frothy-navy/80">
+                        <X className="w-4 h-4 text-frothy-navy/50 flex-shrink-0" />
+                        {tier.excluded}
+                      </li>
+                    )}
                   </ul>
                   <button
                     onClick={() => setBookingOpen(true)}
