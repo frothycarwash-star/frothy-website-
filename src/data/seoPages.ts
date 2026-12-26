@@ -171,7 +171,7 @@ export const seoPages: Record<string, SEOPageData> = {
     badge: 'Paint Protection · Hollywood, FL',
     h1: 'Ceramic Coating in Hollywood, FL',
     intro:
-      "Searching for ceramic coating near you in South Florida? Frothy Carwash Lounge applies professional-grade ceramic coatings in Hollywood, FL, with packages ranging from a 1-year spray sealant to a 5-year ultimate protection package. Every coating is applied by hand after a full paint decontamination.",
+      "Searching for ceramic coating near you in South Florida? Frothy Carwash Lounge applies professional-grade ceramic coatings in Hollywood, FL, with packages ranging from a 1-year coating to a 5-year ultimate protection package. Every coating is applied by hand after a full paint decontamination.",
     heroImage: '/images/ceramic-coating-hollywood-fl.webp',
     sections: [
       {
@@ -184,7 +184,7 @@ export const seoPages: Record<string, SEOPageData> = {
       {
         heading: 'Ceramic coating packages near Hollywood, FL',
         paragraphs: [
-          'We offer four tiers of paint protection depending on how long you plan to keep your vehicle and how much protection you want: an entry-level ceramic spray sealant from $149, a 1-year coating, a 3-year coating (our most popular package), and a 5-year ultimate package that includes wheel and glass ceramic coating.',
+          'We offer three ceramic coating packages depending on how long you plan to keep your vehicle and how much protection you want: a 1-year coating, a 3-year coating (our most popular package), and a 5-year ultimate package that includes wheel and glass ceramic coating. For cars that already have a ceramic coating, we also offer a ceramic spray sealant from $149 that helps the existing coating last longer.',
           'Every ceramic coating starts with paint decontamination — washing, clay bar treatment, and in some cases paint correction — so the coating bonds directly to clean, smooth paint rather than trapping dirt or swirl marks underneath it.',
           'Add-ons like wheel ceramic coating and glass ceramic coating extend the same hydrophobic, easy-clean protection to the parts of your car that take the most abuse from brake dust and road grime.',
         ],

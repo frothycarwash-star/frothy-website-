@@ -2,7 +2,7 @@ const faqs = [
   {
     question: 'How long does ceramic coating last?',
     answer:
-      "It depends on the tier. Our entry-level spray sealant lasts a few months to a year with proper care. Our professionally applied coatings are rated for 1, 3, or 5 years of protection — the 3-year and 5-year packages are the most popular because they hold up well to Hollywood's sun, salt air, and seasonal rain.",
+      "It depends on the tier. Our ceramic spray sealant, made only for cars that already have a ceramic coating, lasts a few months to a year with proper care. Our professionally applied coatings are rated for 1, 3, or 5 years of protection — the 3-year and 5-year packages are the most popular because they hold up well to Hollywood's sun, salt air, and seasonal rain.",
   },
   {
     question: 'Is ceramic coating worth it for a daily driver?',
@@ -17,7 +17,7 @@ const faqs = [
   {
     question: 'How much does ceramic coating cost in Hollywood, FL?',
     answer:
-      'Our ceramic coating packages range from $149 for a spray-applied sealant up to $899–$1,499 for our 5-year, full-vehicle package with wheel and glass coating included. Most customers land in the $299–$699 range for 1 to 3 years of protection. Call (954) 510-3073 for an exact quote based on your vehicle.',
+      'Our ceramic coating packages range from $299 for a 1-year coating up to $899–$1,499 for our 5-year, full-vehicle package with wheel and glass coating included. Most customers land in the $299–$699 range for 1 to 3 years of protection. If your car already has a ceramic coating, our ceramic spray sealant starts at $149 and helps that coating last longer. Call (954) 510-3073 for an exact quote based on your vehicle.',
   },
 ]
 
