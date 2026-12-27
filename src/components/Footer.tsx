@@ -15,6 +15,8 @@ const seoLinks = [
   { label: 'Hand Car Wash Hollywood, FL', to: '/hand-car-wash-hollywood-fl' },
   { label: 'Car Detailing Hollywood, FL', to: '/car-detailing-hollywood-fl' },
   { label: 'Ceramic Coating Hollywood, FL', to: '/ceramic-coating-hollywood-fl' },
+  { label: 'Ceramic Coating Cost', to: '/ceramic-coating-cost-hollywood-fl' },
+  { label: 'Hand Wash vs. Tunnel Wash', to: '/hand-wash-vs-tunnel-wash' },
 ]
 
 const areaLinks = [

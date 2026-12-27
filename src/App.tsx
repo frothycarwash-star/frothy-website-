@@ -17,6 +17,8 @@ const PrivacyPolicy = lazy(() => import('./pages/PrivacyPolicy'))
 const HandCarWashHollywood = lazy(() => import('./pages/HandCarWashHollywood'))
 const CarDetailingHollywood = lazy(() => import('./pages/CarDetailingHollywood'))
 const CeramicCoatingHollywood = lazy(() => import('./pages/CeramicCoatingHollywood'))
+const CeramicCoatingCost = lazy(() => import('./pages/CeramicCoatingCost'))
+const HandWashVsTunnel = lazy(() => import('./pages/HandWashVsTunnel'))
 const CarWashHallandaleBeach = lazy(() => import('./pages/CarWashHallandaleBeach'))
 const CarWashDaniaBeach = lazy(() => import('./pages/CarWashDaniaBeach'))
 const CarWashPembrokePines = lazy(() => import('./pages/CarWashPembrokePines'))
@@ -53,6 +55,8 @@ export default function App() {
             <Route path="/hand-car-wash-hollywood-fl" element={<HandCarWashHollywood />} />
             <Route path="/car-detailing-hollywood-fl" element={<CarDetailingHollywood />} />
             <Route path="/ceramic-coating-hollywood-fl" element={<CeramicCoatingHollywood />} />
+            <Route path="/ceramic-coating-cost-hollywood-fl" element={<CeramicCoatingCost />} />
+            <Route path="/hand-wash-vs-tunnel-wash" element={<HandWashVsTunnel />} />
             <Route path="/car-wash-hallandale-beach-fl" element={<CarWashHallandaleBeach />} />
             <Route path="/car-wash-dania-beach-fl" element={<CarWashDaniaBeach />} />
             <Route path="/car-wash-pembroke-pines-fl" element={<CarWashPembrokePines />} />

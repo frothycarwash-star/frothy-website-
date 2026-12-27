@@ -96,7 +96,7 @@ North Miami Beach proximity to the Atlantic Ocean exposes vehicles to salt-laden
 
         <section className="mb-12">
           <h2 className="text-3xl font-bold text-gray-900 mb-6">Beachside Protection: Membership & Ceramic Options</h2>
-          <p className="text-gray-700 leading-relaxed whitespace-pre-wrap">Our Gold membership ($179/month) provides four Inside & Out washes with wax on every visit and a monthly Signature Detail—good protection for North Miami Beach. Platinum membership ($229/month) swaps in a monthly Executive Finish for maximum coastal protection. Ceramic coating packages ($149–$1,499) provide 1–5 years of protection against salt spray and UV. For North Miami Beach residents with exposed vehicles like convertibles or vehicles parked near the beach, ceramic coating is one of the best investments.</p>
+          <p className="text-gray-700 leading-relaxed whitespace-pre-wrap">Our Gold membership ($179/month) provides four Inside & Out washes with wax on every visit and a monthly Signature Detail—good protection for North Miami Beach. Platinum membership ($229/month) swaps in a monthly Executive Finish for maximum coastal protection. Ceramic coating packages ($299–$1,499) provide 1–5 years of protection against salt spray and UV. For North Miami Beach residents with exposed vehicles like convertibles or vehicles parked near the beach, ceramic coating is one of the best investments.</p>
         </section>
 
         <section className="mb-12">
