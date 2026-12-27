@@ -305,7 +305,7 @@ export const seoPages: Record<string, SEOPageData> = {
       {
         heading: "Time and price",
         paragraphs: [
-          "An exterior hand wash at Frothy takes about 20–30 minutes and costs $25 for a sedan, $35 for an SUV or truck, and $40 for an XL SUV. An Inside & Out wash takes about 35 minutes and costs $40, $50 or $65.",
+          "An exterior hand wash at Frothy takes about 20–30 minutes and costs $25 for a sedan, $35 for an SUV, and $40 for an XL SUV, pickup or 3-row vehicle. An Inside & Out wash takes about 35 minutes and costs $40, $50 or $65.",
           "A tunnel wash makes sense when you only need a fast rinse. A hand wash is the better choice for new paint, dark colors, or a car with a ceramic coating.",
         ],
       },

@@ -8,7 +8,7 @@ import BreadcrumbNav from '../components/BreadcrumbNav'
 
 type Vehicle = 'sedan' | 'suv' | 'xl'
 
-const vehicleLabels: Record<Vehicle, string> = { sedan: 'sedan', suv: 'SUV/truck', xl: 'XL SUV' }
+const vehicleLabels: Record<Vehicle, string> = { sedan: 'sedan', suv: 'SUV', xl: 'XL SUV / Pickup / 3-Row' }
 
 const plans = [
   {
@@ -86,7 +86,7 @@ const rules = [
   { icon: Calendar, text: 'No rollovers — credits reset at end of each billing month' },
   { icon: CreditCard, text: 'Card on file required — auto-billed monthly through Square' },
   { icon: XCircle, text: 'Machine Polish not included — members get 10% off when booked separately' },
-  { icon: HelpCircle, text: 'SUV/Truck and XL SUV pricing is shown above — use the vehicle toggle to see your price' },
+  { icon: HelpCircle, text: 'SUV and XL SUV / Pickup / 3-Row pricing is shown above — use the vehicle toggle to see your price' },
   { icon: Star, text: 'Launch offer — ask about $20 off your first month' },
   { icon: Check, text: 'Cancel anytime — no contracts, no hidden fees' },
 ]
@@ -145,7 +145,7 @@ export default function Memberships() {
                 }`}
               >
                 <Truck className="w-4 h-4" />
-                SUV / Truck
+                SUV
               </button>
               <button
                 onClick={() => setVehicle('xl')}
@@ -154,7 +154,7 @@ export default function Memberships() {
                 }`}
               >
                 <Truck className="w-4 h-4" />
-                XL SUV
+                XL SUV / Pickup / 3-Row
               </button>
             </div>
           </div>
@@ -164,7 +164,7 @@ export default function Memberships() {
             {plans.map((plan) => {
               const price = vehicle === 'sedan' ? plan.sedanPrice : vehicle === 'suv' ? plan.suvPrice : plan.xlPrice
               const squareLink = vehicle === 'sedan' ? plan.sedanLink : vehicle === 'suv' ? plan.suvLink : plan.xlLink
-              // XL SUV plans have no Square checkout link yet — fall back to a phone sign-up.
+              // XL plans have no Square checkout link yet — fall back to a phone sign-up.
               const signupLink = squareLink ?? 'tel:9545103073'
               return (
                 <div
