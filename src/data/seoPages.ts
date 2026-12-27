@@ -243,7 +243,7 @@ export const seoPages: Record<string, SEOPageData> = {
         heading: "What each ceramic coating package includes",
         paragraphs: [
           "1-year coating, $299–$499: paint decontamination prep and a full exterior coat with UV, oxidation and chemical resistance. Paint correction is not included.",
-          "3-year coating, $399–$699: our most popular package. It includes two-stage paint prep and a full exterior coat. You can add glass coating for $100–$250 or wheel coating for $150–$300.",
+          "3-year coating, $399–$699: our most popular package. It includes multi-stage paint correction and a full exterior coat. You can add glass coating for $100–$250 or wheel coating for $150–$300.",
           "5-year coating, $899–$1,499: full decontamination, multi-stage paint correction prep, and coating on the exterior, trim, wheels and glass. It comes with a certificate of protection.",
         ],
       },

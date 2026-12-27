@@ -29,7 +29,7 @@ const tiers = [
     tier: '3-Year Protection · Most Popular',
     name: 'Ceramic Coating — 3 Year',
     price: '$399–$699',
-    features: ['3-year professional ceramic coating', 'Advanced hydrophobic formula', 'Chemical & swirl resistance', 'UV + oxidation protection', 'Two-stage paint prep', 'Full exterior coat', 'Glass ceramic coating +$100–$250', 'Wheel ceramic coating +$150–$300'],
+    features: ['3-year professional ceramic coating', 'Advanced hydrophobic formula', 'Chemical & swirl resistance', 'UV + oxidation protection', 'Multi-stage paint correction prep', 'Full exterior coat', 'Glass ceramic coating +$100–$250', 'Wheel ceramic coating +$150–$300'],
     featured: true,
     badge: 'Best Value',
     span: false,
