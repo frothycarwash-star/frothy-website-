@@ -16,7 +16,7 @@ import {
 
 type Vehicle = 'sedan' | 'suv' | 'xl'
 
-const vehicleLabels: Record<Vehicle, string> = { sedan: 'Sedan', suv: 'SUV/Truck', xl: 'XL SUV' }
+const vehicleLabels: Record<Vehicle, string> = { sedan: 'Sedan', suv: 'SUV', xl: 'XL SUV / Pickup / 3-Row' }
 
 type PricedService = { name: string; sedanPrice: number; suvPrice: number; xlPrice: number }
 
@@ -248,7 +248,7 @@ export default function Services() {
                 }`}
               >
                 <Truck className="w-4 h-4" />
-                SUV / Truck
+                SUV
               </button>
               <button
                 onClick={() => setVehicle('xl')}
@@ -257,7 +257,7 @@ export default function Services() {
                 }`}
               >
                 <Truck className="w-4 h-4" />
-                XL SUV
+                XL SUV / Pickup / 3-Row
               </button>
             </div>
           </div>
