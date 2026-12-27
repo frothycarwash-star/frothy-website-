@@ -99,7 +99,7 @@ export const PAGE_SEO = {
   },
   ceramic: {
     title: 'Ceramic Coating Hollywood FL | Frothy Carwash Lounge',
-    description: 'Professional ceramic coating in Hollywood, FL. 1, 3, and 5-year packages from $149 with UV protection and hydrophobic finish. Call for a free quote.',
+    description: 'Professional ceramic coating in Hollywood, FL. 1, 3, and 5-year packages from $299 with UV protection and hydrophobic finish. Call for a free quote.',
     canonical: '/ceramic',
   },
   memberships: {

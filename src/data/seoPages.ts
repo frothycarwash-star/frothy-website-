@@ -167,7 +167,7 @@ export const seoPages: Record<string, SEOPageData> = {
     slug: '/ceramic-coating-hollywood-fl',
     title: 'Ceramic Coating Hollywood FL | Paint Protection Near Me | Frothy',
     description:
-      'Ceramic coating in Hollywood, FL from $149. 1, 3, and 5-year paint protection packages with hydrophobic finish and UV gloss. Free quotes at Frothy.',
+      'Ceramic coating in Hollywood, FL from $299. 1, 3, and 5-year paint protection packages with hydrophobic finish and UV gloss. Free quotes at Frothy.',
     badge: 'Paint Protection · Hollywood, FL',
     h1: 'Ceramic Coating in Hollywood, FL',
     intro:
@@ -228,5 +228,110 @@ export const seoPages: Record<string, SEOPageData> = {
       { label: 'Contact & Directions', to: '/contact' },
     ],
     ctaHeading: 'Get a free ceramic coating quote',
+  },
+
+  ceramicCost: {
+    slug: '/ceramic-coating-cost-hollywood-fl',
+    title: "Ceramic Coating Cost in Hollywood, FL | Prices | Frothy",
+    description: "Ceramic coating in Hollywood, FL costs $299 to $1,499 at Frothy. See 1, 3 and 5-year prices, what is included, and what changes the price.",
+    badge: "Ceramic Coating Prices · Hollywood, FL",
+    h1: "How Much Does Ceramic Coating Cost in Hollywood, FL?",
+    intro: "At Frothy Carwash Lounge, ceramic coating costs $299–$499 for 1 year of protection, $399–$699 for 3 years, and $899–$1,499 for 5 years. The exact price depends on the size and condition of your car.",
+    heroImage: '/images/ceramic-coating-hollywood-fl.webp',
+    sections: [
+      {
+        heading: "What each ceramic coating package includes",
+        paragraphs: [
+          "1-year coating, $299–$499: paint decontamination prep and a full exterior coat with UV, oxidation and chemical resistance. Paint correction is not included.",
+          "3-year coating, $399–$699: our most popular package. It includes two-stage paint prep and a full exterior coat. You can add glass coating for $100–$250 or wheel coating for $150–$300.",
+          "5-year coating, $899–$1,499: full decontamination, multi-stage paint correction prep, and coating on the exterior, trim, wheels and glass. It comes with a certificate of protection.",
+        ],
+      },
+      {
+        heading: "What changes the price",
+        paragraphs: [
+          "The size and condition of your car set the price. A coating does not hide scratches or swirl marks, so those need paint correction before the coating goes on.",
+          "Paint correction costs $150–$300 for one step, $300–$700 for two steps, and $700–$1,500 for three steps. We will tell you honestly whether your paint needs it.",
+        ],
+      },
+      {
+        heading: "Already have a ceramic coating?",
+        paragraphs: [
+          "Our ceramic spray sealant costs $149 for a sedan, $169 for an SUV and $189 for an XL SUV. It helps an existing coating last longer. We don't recommend it for cars without one.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "What is the cheapest ceramic coating at Frothy?",
+        answer: "Our 1-year ceramic coating is the lowest-priced coating, from $299. The $149 spray sealant is only for cars that already have a ceramic coating.",
+      },
+      {
+        question: 'How long does the ceramic coating application take?',
+        answer:
+          'Most ceramic coating appointments take a half day to a full day, depending on the tier and whether paint correction is needed beforehand. We recommend booking ahead for ceramic coating services.',
+      },
+      {
+        question: 'Is ceramic coating worth it in Florida?',
+        answer:
+          "Yes — Florida's intense UV exposure, salt air, and frequent rain make paint protection especially valuable. Ceramic coating blocks UV-related fading, repels water and salt, and makes regular washing easier.",
+      },
+    ],
+    internalLinks: [
+      { label: 'View Ceramic Coating Pricing', to: '/ceramic' },
+      { label: 'Ceramic Coating in Hollywood, FL', to: '/ceramic-coating-hollywood-fl' },
+      { label: 'Hand Car Wash in Hollywood, FL', to: '/hand-car-wash-hollywood-fl' },
+      { label: 'Contact & Directions', to: '/contact' },
+    ],
+    ctaHeading: 'Get a free ceramic coating quote',
+  },
+
+  handVsTunnel: {
+    slug: '/hand-wash-vs-tunnel-wash',
+    title: "Hand Car Wash vs. Tunnel Wash: Which Is Better? | Frothy",
+    description: "Hand wash or tunnel wash? Compare paint safety, time and price, with real prices from a hand car wash in Hollywood, FL.",
+    badge: "Car Care Guide · Hollywood, FL",
+    h1: "Hand Car Wash vs. Tunnel Wash",
+    intro: "A tunnel wash is usually faster and cheaper. A hand wash is gentler on paint and cleans spots machines miss. If you care about your paint, choose the hand wash.",
+    heroImage: '/images/hand-car-wash-service-hollywood-fl.webp',
+    sections: [
+      {
+        heading: "How each one treats your paint",
+        paragraphs: [
+          "Many tunnel washes use the same brushes or cloth strips on every car. Grit from one car can drag across the next, which can leave swirl marks over time. Touchless washes avoid the brushes but rely on water pressure and stronger soap.",
+          "At Frothy, we wash every car by hand with soft mitts and car-safe soap, using the two-bucket method. We rinse the mitt between panels and hand dry with microfiber towels.",
+        ],
+      },
+      {
+        heading: "Time and price",
+        paragraphs: [
+          "An exterior hand wash at Frothy takes about 20–30 minutes and costs $25 for a sedan, $35 for an SUV or truck, and $40 for an XL SUV. An Inside & Out wash takes about 35 minutes and costs $40, $50 or $65.",
+          "A tunnel wash makes sense when you only need a fast rinse. A hand wash is the better choice for new paint, dark colors, or a car with a ceramic coating.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Is a tunnel wash bad for a ceramic coating?",
+        answer: "It can be. Brushes can leave swirl marks that dull the gloss. We recommend hand washing a coated car about every two weeks.",
+      },
+      {
+        question: 'Do I need an appointment for a hand wash?',
+        answer:
+          'No — walk-ins are welcome for hand washes 7 days a week, 8AM to 7PM. Signature Detailing and ceramic coating appointments are recommended so we can allocate enough time for your vehicle.',
+      },
+      {
+        question: 'Do you wash luxury and exotic vehicles?',
+        answer:
+          'Absolutely. Because every wash is done by hand with car-safe products, we regularly hand wash luxury, exotic, and high-end vehicles where paint care matters most.',
+      },
+    ],
+    internalLinks: [
+      { label: 'View All Services & Pricing', to: '/services' },
+      { label: 'Hand Car Wash in Hollywood, FL', to: '/hand-car-wash-hollywood-fl' },
+      { label: 'Monthly Memberships', to: '/memberships' },
+      { label: 'Contact & Directions', to: '/contact' },
+    ],
+    ctaHeading: 'Walk in today for a premium hand car wash',
   },
 }
